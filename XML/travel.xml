@@ -1,2 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<book>
 <title>Travel to Brussels</title>
-<price currency="EUR">300</price> 
+<price currency="USD">901</price> <!--It is the average.-->
+</book>
+<note>When you are in Brussels, you can buy some waffles there.</note>
