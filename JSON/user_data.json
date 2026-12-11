@@ -1,0 +1,26 @@
+{
+    "data": {
+        "username": "Alexfoo123",
+        "password": "Password123Foo",
+        "email": "secretguy123@web123.org",
+        "isMember": false,
+        "hasFriends": true,
+        "member_code": null,
+        "passions": [
+            "Python",
+            "JavaScript"
+        ],
+        "projects": [
+            {
+                "The dance": {
+                    "id": 1434393
+                }
+            },
+            {
+                "The foobar game": {
+                    "id": 123839
+                }
+            }
+        ]
+    }
+}
